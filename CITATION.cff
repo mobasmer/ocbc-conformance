@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Conformance Checking for Object-Centric Behavioral Constraints using Relational Databases"
+authors:
+  - family-names: "Fălcușan"
+    given-names: "Radu-Dan"
+date-released: "2024-12-19"
+version: "1.0.0"
+doi: "10.1234/example-doi"
+url: "https://github.com/falcusanradu/master-thesis"

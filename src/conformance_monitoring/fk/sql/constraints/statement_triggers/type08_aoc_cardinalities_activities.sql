@@ -1,0 +1,1 @@
+-- In this case, no checks needed as we can model via FK constraint that each event should at least relate to one object of a certain type.

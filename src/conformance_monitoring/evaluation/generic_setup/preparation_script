@@ -1,0 +1,10 @@
+#!/bin/bash
+
+DB_NAME="your_database"
+DB_USER="your_user"
+SQL_DIR="scripts/conformance_monitoring/sql/setup"
+
+psql -U "$DB_USER" -d "$DB_NAME" -f "$SQL_DIR/01_prepare_base_table.sql"
+psql -U "$DB_USER" -d "$DB_NAME" -f "$SQL_DIR/02_create_temp_event_log.sql"
+psql -U "$DB_USER" -d "$DB_NAME" -f "$SQL_DIR/fk_03_schema_creation_cm.sql"
+psql -U "$DB_USER" -d "$DB_NAME" -f "$SQL_DIR/ocel_03_schema_creation_cm.sql"

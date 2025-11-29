@@ -1,0 +1,9 @@
+-- only for overview:
+-- Type 2 constraints: The object model must be a fulfilled object model.
+    -- Partially ensured through checking the type 01 constraints, but as in incremental setting, we do not have
+    -- a definite last event, we only check the always constraints and apply constraints of the conformance checking
+    -- setting on then historical data.
+-- Type 4 constraints: The activity of each event e ∈ E must be represented in the behavioral model.
+    -- That is ensured through the proper definition of event_map_type and FK constraints from event to event_map_type.
+-- Type 5 constraints: Each event must only refer to objects that exist in its corresponding object model.
+    -- That is ensured through FK in event_objects table.

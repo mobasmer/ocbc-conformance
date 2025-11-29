@@ -1,0 +1,2 @@
+-- % TODO: imporatnt:
+-- % Idea: check the \textbf{ocel\_time} that is stored into the event table and compare it to the one stored into the object tables. Maybe this is a way to track the changed of the log.
