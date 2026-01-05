@@ -1,4 +1,4 @@
-# master-thesis
+# OCBC Conformance Checking
 
 1. Start db using
 
